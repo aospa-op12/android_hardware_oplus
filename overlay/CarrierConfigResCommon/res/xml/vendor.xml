@@ -3864,7 +3864,8 @@
         <boolean name="disable_filter_out_conference_host" value="true" />
         <boolean name="identify_high_definition_calls_in_call_log_bool" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
-        <string name="carrier_name_string">China Mobile</string>
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国移动</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="allow_add_call_during_video_call" value="true" />
         <boolean name="allow_hold_video_call_bool" value="true" />
@@ -3920,7 +3921,7 @@
         <boolean name="config_hide_vt_callforward_option" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
         <boolean name="carrier_name_override_bool" value="true" />
-        <string name="carrier_name_string">China Unicom</string>
+        <string name="carrier_name_string">中国联通</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="config_update_volte_icon" value="true" />
         <boolean name="check_mobile_data_for_cf" value="true" />
@@ -3994,7 +3995,8 @@
         <boolean name="disable_filter_out_conference_host" value="true" />
         <boolean name="identify_high_definition_calls_in_call_log_bool" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
-        <string name="carrier_name_string">China Mobile</string>
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国移动</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="allow_add_call_during_video_call" value="true" />
         <boolean name="allow_hold_video_call_bool" value="true" />
@@ -4047,6 +4049,8 @@
             <item value="supl" />
         </string-array>
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国电信</string>
         <boolean name="allow_add_call_during_video_call" value="false" />
         <boolean name="allow_hold_video_call_bool" value="false" />
         <boolean name="config_common_callsettings_support_bool" value="true" />
@@ -4154,6 +4158,8 @@
         <boolean name="ignore_data_enabled_changed_for_video_calls" value="true" />
         <boolean name="config_hide_vt_callforward_option" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国电信</string>
         <boolean name="vilte_data_is_metered_bool" value="false" />
         <boolean name="supports_video_back_tone_bool" value="true" />
         <boolean name="config_disable_clir_over_ut" value="true" />
@@ -4196,7 +4202,7 @@
         <boolean name="config_hide_vt_callforward_option" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
         <boolean name="carrier_name_override_bool" value="true" />
-        <string name="carrier_name_string">China Unicom</string>
+        <string name="carrier_name_string">中国联通</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="config_update_volte_icon" value="true" />
         <boolean name="check_mobile_data_for_cf" value="true" />
@@ -4267,6 +4273,8 @@
         <boolean name="disable_filter_out_conference_host" value="true" />
         <boolean name="identify_high_definition_calls_in_call_log_bool" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国移动</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="allow_add_call_during_video_call" value="true" />
         <boolean name="allow_hold_video_call_bool" value="true" />
@@ -4392,7 +4400,7 @@
         <boolean name="config_hide_vt_callforward_option" value="true" />
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
         <boolean name="carrier_name_override_bool" value="true" />
-        <string name="carrier_name_string">China Unicom</string>
+        <string name="carrier_name_string">中国联通</string>
         <boolean name="support_video_conference_call_bool" value="false" />
         <boolean name="config_update_volte_icon" value="true" />
         <boolean name="check_mobile_data_for_cf" value="true" />
@@ -4450,6 +4458,8 @@
             <item value="supl" />
         </string-array>
         <boolean name="carrier_parse_number_on_forward_call_bool" value="true" />
+        <boolean name="carrier_name_override_bool" value="true" />
+        <string name="carrier_name_string">中国电信</string>
         <boolean name="allow_add_call_during_video_call" value="false" />
         <boolean name="allow_hold_video_call_bool" value="false" />
         <boolean name="config_common_callsettings_support_bool" value="true" />
