@@ -5,6 +5,9 @@
 /dev/aw882xx_smartpa    u:object_r:oplus_awsmartpa_device:s0
 /dev/tfa98xx            u:object_r:oplus_tfasmartpa_device:s0
 
+# Audio
+/mnt/vendor/persist/media(/.*)?                                                 u:object_r:vendor_persist_media_file:s0
+
 # Camera
 /data/vendor/camera_update(/.*)?                                                u:object_r:vendor_camera_update_data_file:s0
 /data/vendor/explorer(/.*)?                                                     u:object_r:vendor_explorer_data_file:s0
