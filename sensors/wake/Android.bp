@@ -1,10 +1,10 @@
 //
-// SPDX-FileCopyrightText: 2022-2025 The LineageOS Project
+// SPDX-FileCopyrightText: 2022-2026 The LineageOS Project
 // SPDX-License-Identifier: Apache-2.0
 //
 
 cc_library_shared {
-    name: "sensors.oplus",
+    name: "sensors.udfps",
     defaults: ["hidl_defaults"],
     srcs: [
         "Sensor.cpp",
@@ -27,7 +27,7 @@ cc_library_shared {
         "android.hardware.sensors@1.0-convert",
         "android.hardware.sensors@2.X-multihal",
     ],
-    cflags: ["-DLOG_TAG=\"sensors.oplus\""] + select(soong_config_variable("oplus_sensors", "uses_tap_sensor"), {
+    cflags: ["-DLOG_TAG=\"sensors.udfps\""] + select(soong_config_variable("oplus_sensors", "uses_tap_sensor"), {
         "true": ["-DUSES_TAP_SENSOR"],
         default: [],
     })
